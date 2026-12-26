@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Jimmy Lu</title>
+<script>try{if(localStorage.getItem("jl-theme")==="race")document.documentElement.dataset.mode="race"}catch{}</script>
+<meta name="claude:search" content="Personal portfolio website of Jimmy Lu, a mechanical engineering student at Waterloo seeking fall 2027 internships. Visitors open sections for experience and projects, and play music from a small corner player. Huge type and a 3D formula car on a neon cyberpunk night road, with a daytime race track theme.">
+<meta name="description" content="Jimmy Lu, mechanical engineering at the University of Waterloo. Seeking fall 2027 internships.">
+<link rel="canonical" href="https://jimmylu.ca/">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://jimmylu.ca/">
+<meta property="og:title" content="Jimmy Lu, mechanical engineering at Waterloo">
+<meta property="og:description" content="Robotic grippers, gearboxes and learning agents. Seeking fall 2027 internships.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='16' fill='%2317171a'/%3E%3Ccircle cx='16' cy='16' r='9' fill='none' stroke='%235fe0ff' stroke-width='6' stroke-dasharray='4 3.07'/%3E%3Ccircle cx='16' cy='16' r='6' fill='none' stroke='%235fe0ff' stroke-width='4'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:ital,wdth,wght@0,100..125,400..800;1,100..125,400..800&display=swap">
+<link rel="stylesheet" href="css/site.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header>
+  <button id="logo" aria-label="Jimmy Lu">JL</button>
+  <nav aria-label="Main"><a href="#experience">Experience</a><a href="#projects">Projects</a><a class="opt" href="#contact">Contact</a><a href="jimmy-lu-resume.pdf" target="_blank" rel="noopener">Resume</a></nav>
+  <button id="mode">Race day</button>
+</header>
+<div id="revs" aria-hidden="true"></div>
+<main id="main">
+<section class="hero" id="top">
+  <canvas id="scene" aria-hidden="true"></canvas>
+  <h1 class="cad" data-t="Jimmy Lu"><span>Jimmy Lu</span></h1>
+  <div class="who">
+    <p class="lead"><b>First-year mechanical engineering student at UWaterloo, passionate about automotive, robotics and consumer product design.</b> Also into music, league of legends and badminton.</p>
+    <a class="seek" href="#contact">Seeking fall 2027 internships</a>
+  </div>
+  <div class="rig">
+    <canvas id="car" role="img" aria-label="A blue formula race car driving down the road"></canvas>
+  </div>
+</section>
+<details class="sec" id="experience">
+<summary><h2 class="cad" data-t="Experience"><span>Experience</span></h2><p>DSBJ, UW Formula Electric, Western Mechatronics</p><i aria-hidden="true"></i></summary>
+<div class="in">
+<div class="edu">
+    <div><h3>BASc, Mechanical Engineering</h3><p>University of Waterloo, Honours and Co-op<br>Sept 2026 to May 2031</p></div>
+    <div><h3>Coursework</h3><p>Mechanics, linear algebra, object-oriented programming, engineering design, chemistry</p></div>
+    <div><h3>Tools</h3><p>SolidWorks, Fusion 360, AutoCAD, 3D printing, GD&amp;T, drafting, freehand drawing, Excel, MS Office</p></div>
+    <div><h3>Languages</h3><p>English, Mandarin (native)</p></div>
+  </div>
+<ul class="xp">
+    <li><p class="when">Jan to May 2027</p><div><h3>Manufacturing engineering intern</h3><p class="org">Dongshan Precision (DSBJ)</p></div><p><mark>Up next</mark> Incoming for winter 2027.</p></li>
+    <li><p class="when">Sept 2026 to now</p><div><h3>Aerodynamics team member</h3><p class="org">UW Formula Electric</p></div><p>Assist with aerodynamic surface modelling in AutoCAD and review vehicle packaging constraints. Prepare and simplify CAD models for CFD and airflow analysis.</p></li>
+    <li><p class="when">May to Aug 2026</p><div><h3>Laborer</h3><p class="org">Superior Roofing</p></div><p>Installed structural components on residential sites with power tools, pneumatics and heavy machinery. Worked from blueprints and field measurements, and solved fitment problems on site to keep jobs on schedule.</p></li>
+    <li><p class="when">Sept 2022 to Aug 2024</p><div><h3>Team captain</h3><p class="org">Western Mechatronics</p></div><p>Led mechanical design, assembly and testing of a competition robot for a team of 5. Reworked gear ratios, sensor placement and weight distribution to stop the drivetrain overheating, cutting mechanical failures from <b>14% to 5%</b> across 30+ tournament rounds.</p></li>
+    <li><p class="when">2019 to now</p><div><h3>Varsity badminton</h3><p class="org">Waterloo Warriors and GX Badminton</p></div><p>Compete on the Waterloo varsity team. Former <b>#2</b> at Canada Junior Nationals and <b>#1</b> in Alberta. Represented Team Canada at the Pan-American Junior Games and Canadian Winter Games.</p></li>
+  </ul>
+</div>
+</details>
+<details class="sec" id="projects">
+<summary><h2 class="cad" data-t="Projects"><span>Projects</span></h2><p>Five builds, from CAD to code</p><i aria-hidden="true"></i></summary>
+<div class="in">
+<div class="projs">
+<button class="pick" id="t0" aria-expanded="true" aria-controls="p0"><b>Robotic gripper</b><span>A gear-driven gripper with jaws that stay parallel</span></button>
+<article id="p0" aria-labelledby="t0">
+<div class="vis two"><figure><img src="img/gripper-cad.jpg" width="460" height="310" alt="CAD model of the gripper: a pinion and two large gears driving jointed links to two jaws" loading="lazy"><figcaption>CAD model</figcaption></figure><figure><img src="img/gripper-print.jpg" width="300" height="200" alt="White 3D printed gripper" loading="lazy"><figcaption>Printed prototype</figcaption></figure></div>
+<div class="txt"><p>One pinion drives two meshed gears, and each gear swings a four-bar linkage that keeps its jaw parallel through the whole stroke. I designed it around how it would print, then tested different contact-face cuts to make up for how slippery printed plastic is.</p><p class="fig"><b>25%</b>better grip stability than the first prints, holding static loads up to 3 kg</p></div>
+<p class="tools">Fusion 360, FDM printing, tolerance analysis, load testing</p>
+</article>
+<button class="pick" id="t1" aria-expanded="false" aria-controls="p1"><b>3-speed gearbox</b><span>A constant-mesh manual transmission, modelled in full</span></button>
+<article id="p1" aria-labelledby="t1" hidden>
+<div class="vis model"><canvas id="box" role="img" aria-label="A 3D constant-mesh gearbox with three speeds, turning slowly. Drag to turn it."></canvas><div class="gears" id="gate" role="group" aria-label="Gear"><span>Gear</span><button data-g="1">1</button><button data-g="2">2</button><button data-g="3">3</button></div></div>
+<div class="vis two"><figure><img src="img/gearbox-cad.jpg" width="365" height="310" alt="CAD model of the gearbox in perspective" loading="lazy"><figcaption>CAD model</figcaption></figure><figure><img src="img/gearbox-side.jpg" width="480" height="325" alt="Side view showing gear pairs on two parallel shafts" loading="lazy"><figcaption>Side view</figcaption></figure></div>
+<div class="txt"><p>The input and output shafts share one axis but aren't joined. Power drops to a layshaft below and comes back up through whichever gear is engaged. Revolute joints and motion links simulate the power flow, so I could verify ratios and clearances.</p><p class="fig"><b>54</b>teeth in every pair, so one centre distance fits them all</p></div>
+<p class="tools">Fusion 360, involute gear design, motion simulation</p>
+</article>
+<button class="pick" id="t2" aria-expanded="false" aria-controls="p2"><b>Path-planning agent</b><span>A taxi that learns its own way around</span></button>
+<article id="p2" aria-labelledby="t2" hidden>
+<div class="vis"><div id="grid" role="img" aria-label="A trained taxi picking up and dropping off passengers on a five by five grid"></div><p class="cap" id="fare">Live demo, trained in your browser</p></div>
+<div class="txt"><p>A Q-learning agent that starts out knowing nothing and learns to find the passenger, get around the walls and drop them at the right corner. It solves Gymnasium's Taxi-v3, with 500 states and 6 actions, over 10,000 training episodes.</p><p class="fig"><b>95%</b>obstacle-avoidance success rate</p></div>
+<p class="tools">Python, NumPy, Farama Gymnasium, temporal-difference learning</p>
+</article>
+<button class="pick" id="t3" aria-expanded="false" aria-controls="p3"><b>100 m sprint model</b><span>How fast can a human run?</span></button>
+<article id="p3" aria-labelledby="t3" hidden>
+<div class="vis track"><div id="lanes"></div><p class="cap">Positions when the fastest runner finishes, at average speed</p></div>
+<div class="txt"><p>A 4000-word paper from Western Canada High School. I cleaned a century of world records, corrected for the switch from hand timing to electronic, and compared linear, exponential and quadratic models. The first two eventually predict impossible times. The quadratic fit best and bottoms out in 2109.</p><p class="fig"><b>0.955</b>R² for the quadratic model</p></div>
+<p class="tools">Excel, non-linear regression, residual and error analysis</p>
+</article>
+<button class="pick" id="t4" aria-expanded="false" aria-controls="p4"><b>Booking assistant</b><span>A chatbot for CENTURY 21 ACE</span></button>
+<article id="p4" aria-labelledby="t4" hidden>
+<div class="vis chat"><p class="me">I'd like to see a two-bedroom this week.</p><p>Happy to help. Which days work for you?</p><p class="me">Thursday after 5.</p><p>You're booked for Thursday at 5:30.</p><p class="cap">Example conversation</p></div>
+<div class="txt"><p>A Botpress conversational agent that handles intake, inquiries and viewing schedules for a real estate office.</p><p class="fig"><b>18%</b>more bookings in 3 months, with replies up to 2 days faster</p></div>
+<p class="tools">Botpress, conversation design</p>
+</article>
+</div>
+</div>
+</details>
+</main>
+<footer id="contact">
+  <h2 class="cad" data-t="Hiring for fall 2027?"><span>Hiring for fall 2027?</span></h2>
+  <p class="say">I'm most excited by hardware: robotics, automotive and consumer tech.</p>
+  <p class="mail"><a href="mailto:j463lu@uwaterloo.ca">j463lu@uwaterloo.ca</a></p>
+  <p class="acts"><button class="btn" id="copy">Copy email</button><a class="btn" href="jimmy-lu-resume.pdf" target="_blank" rel="noopener">Resume</a><a class="btn" href="https://www.linkedin.com/in/lzj828/" target="_blank" rel="noopener">LinkedIn</a></p>
+</footer>
+<aside id="music" aria-label="Music player">
+  <div id="mbody">
+    <div class="mhead"><p>What I'm listening to</p><button id="shuffle">Shuffle</button></div>
+    <ol id="tracks"></ol>
+    <p id="spnote" hidden>Spotify can't play inside this page here. <a id="splink" href="https://open.spotify.com" target="_blank" rel="noopener">Listen on Spotify</a></p>
+    <div id="spotify"></div>
+  </div>
+  <div class="mbar">
+    <button id="mopen" aria-expanded="false" aria-controls="mbody" aria-label="Show playlist"><img id="art" alt="" width="44" height="44"><span class="song"><b id="tname"></b><small id="tart"></small></span></button>
+    <button id="prev" aria-label="Previous song"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 5h3v14H6zM20 5v14L10 12z"/></svg></button><button id="play" aria-label="Play"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4l13 8-13 8z"/></svg></button><button id="next" aria-label="Next song"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5h3v14h-3zM4 5l10 7-10 7z"/></svg></button>
+    <i id="bar"></i>
+  </div>
+</aside>
+<div id="toast" role="status"></div>
+<script src="vendor/three.min.js"></script>
+<script src="js/site.js"></script>
+<script src="js/gearbox.js"></script>
+<script src="js/projects.js"></script>
+<script src="js/car.js"></script>
+<script src="js/scene.js"></script>
+<script src="js/effects.js"></script>
+<script src="js/playlist.js"></script>
+</body>
+</html>
